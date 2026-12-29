@@ -137,3 +137,5 @@ The pipeline's robust design is a result of overcoming several significant techn
 *   **Modularization:** Breaking down a monolithic workflow into distinct, manageable Jupyter Notebooks for enhanced debuggability and a clear, sequential execution path.
 
 This robust framework now provides a solid foundation for further performance tuning and comprehensive analysis.
+
+License: the code in this repository is released under the MIT License (see LICENSE). Internet2 data, and files made from it, are not covered.
